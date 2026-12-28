@@ -128,7 +128,7 @@ This project is distributed under the MIT License. See the [LICENSE](LICENSE) fi
 
 ## Contact
 
-- **GitHub:** [BlueshiftML](https://github.com/BlueshiftML)
+- **GitHub:** [TheBlueshiftHQ](https://github.com/TheBlueshiftHQ)
 - **Discord:** [Blueshift](https://discord.com/users/1380654351814758450)
 
 ---
