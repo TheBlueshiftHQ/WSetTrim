@@ -4,6 +4,7 @@ Windows memory utility for trimming working sets — available as GUI and CLI.
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![C++20](https://img.shields.io/badge/C%2B%2B-20-blue.svg)](https://isocpp.org/)
+[![Release](https://img.shields.io/github/v/release/TheBlueshiftHQ/WSetTrim)](https://github.com/TheBlueshiftHQ/WSetTrim/releases)
 
 **WSetTrim** is a Windows memory management utility that frees RAM by trimming the working sets of processes. It operates in two modes: graphical interface (`wsettrim_gui.exe`) and command-line interface (`wsettrim.exe`).
 
